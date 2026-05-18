@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShopCalc — Account Deletion</title>
+<meta name="description" content="ShopCalc has no accounts. This page explains what deleting the app removes and what is outside our scope.">
+<meta name="robots" content="index, follow">
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #ffffff; color: #1a1a1a; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.75rem; margin: 0 0 0.25rem; }
+  h2 { font-size: 1.25rem; margin: 2rem 0 0.5rem; border-bottom: 1px solid #eaeaea; padding-bottom: 0.25rem; }
+  p, li { font-size: 1rem; }
+  ul, ol { padding-left: 1.25rem; }
+  code { background: #f5f5f5; padding: 0.05rem 0.3rem; border-radius: 3px; font-size: 0.95em; }
+  a { color: #0a58ca; text-decoration: underline; }
+  a:hover { color: #06408f; }
+  .meta { color: #555; font-size: 0.95rem; margin: 0 0 1.5rem; }
+  nav { margin: 0.75rem 0 2rem; font-size: 0.95rem; }
+  nav a { margin-right: 1rem; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #eaeaea; color: #555; font-size: 0.9rem; }
+  footer a { color: #555; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Account Deletion — ShopCalc</h1>
+  <p class="meta"><strong>Last updated:</strong> 2026-05-18</p>
+  <nav>
+    <a href="./">Support</a>
+    <a href="./privacy.html">Privacy Policy</a>
+    <a href="./terms.html">Terms of Use</a>
+    <a href="./delete-account.html">Account Deletion</a>
+  </nav>
+
+  <h2>ShopCalc does not use accounts</h2>
+  <p>ShopCalc does not require you to create an account. We do not ask for your email, name, phone number, or any other identifier. There is no sign-up flow inside the app and no login screen.</p>
+  <p>Because ShopCalc has no account system, there is no account for us to delete on a server. All ShopCalc data that exists for you lives on your iPhone.</p>
+
+  <h2>What deleting the app does</h2>
+  <p>Deleting ShopCalc from your iPhone removes everything ShopCalc stored on your device, including:</p>
+  <ul>
+    <li>Your display currency and UI language preference (<code>shopcalc_prefs_v1</code>)</li>
+    <li>Your recent calculations (<code>shopcalc_recent_v1</code>)</li>
+    <li>Your saved Price Memory entries (<code>shopcalc_price_memory_v1</code>)</li>
+    <li>Any transient Basket Total state (already cleared on app close)</li>
+  </ul>
+  <p>There is no server-side residue to clean up. We do not operate a backend for ShopCalc 1.0.</p>
+
+  <h2>What is outside our scope</h2>
+  <ul>
+    <li><strong>App Store install records and standard developer telemetry</strong> — Apple keeps anonymous developer-facing data (install counts, crash diagnostics, ad-attribution postbacks via SKAdNetwork). Apple's policies govern this layer; we cannot delete Apple's records on your behalf.</li>
+    <li><strong>AdMob ad serving</strong> — the Google Mobile Ads SDK processes ad-related data per Google's policies even in non-personalized mode. To manage Google ad personalization, see <a href="https://adssettings.google.com">adssettings.google.com</a>. To limit Apple's advertising identifier, see iOS Settings &rarr; Privacy &amp; Security &rarr; Apple Advertising and Tracking.</li>
+    <li><strong>Amazon</strong> — if you tapped the "Real-world deals" card, you visited Amazon directly. Amazon's account and privacy controls govern that visit.</li>
+  </ul>
+
+  <h2>How to fully remove yourself from ShopCalc's scope</h2>
+  <ol>
+    <li>Delete the ShopCalc app from your iPhone.</li>
+    <li>(Optional, regional) Adjust Google ad personalization at <a href="https://adssettings.google.com">adssettings.google.com</a>.</li>
+    <li>(Optional, regional) Manage Apple ad-tracking limits in iOS Settings &rarr; Privacy &amp; Security &rarr; Apple Advertising and Tracking.</li>
+  </ol>
+  <p>That's the full extent of "deletion" for ShopCalc 1.0, because nothing about you lives on a ShopCalc-controlled server.</p>
+
+  <h2>Israeli privacy-law context</h2>
+  <p>Under the Israeli Privacy Protection Law (1981, as amended), you have the right to request deletion of your personal data held by a controller. Because ShopCalc 1.0 does not store personal data about you on systems we control, this right is satisfied by deleting the app from your device. If you believe ShopCalc holds personal data about you and want a written confirmation that nothing exists on our side, contact us using the address below.</p>
+
+  <h2>Contact</h2>
+  <p>Account-deletion questions: <a href="mailto:sbs.app.supp@gmail.com">sbs.app.supp@gmail.com</a></p>
+
+  <footer>
+    Source: <a href="https://github.com/ShonBaranes/shopcalc-support">github.com/ShonBaranes/shopcalc-support</a> &middot; Last updated 2026-05-18
+  </footer>
+</main>
+</body>
+</html>

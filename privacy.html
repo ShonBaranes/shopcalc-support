@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShopCalc — Privacy Policy</title>
+<meta name="description" content="Privacy Policy for ShopCalc — Real Price, an iOS shopping calculator by SB Studio.">
+<meta name="robots" content="index, follow">
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #ffffff; color: #1a1a1a; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.75rem; margin: 0 0 0.25rem; }
+  h2 { font-size: 1.25rem; margin: 2rem 0 0.5rem; border-bottom: 1px solid #eaeaea; padding-bottom: 0.25rem; }
+  h3 { font-size: 1.05rem; margin: 1.25rem 0 0.4rem; }
+  p, li, td, th { font-size: 1rem; }
+  ul { padding-left: 1.25rem; }
+  code { background: #f5f5f5; padding: 0.05rem 0.3rem; border-radius: 3px; font-size: 0.95em; }
+  a { color: #0a58ca; text-decoration: underline; }
+  a:hover { color: #06408f; }
+  .meta { color: #555; font-size: 0.95rem; margin: 0 0 1.5rem; }
+  nav { margin: 0.75rem 0 2rem; font-size: 0.95rem; }
+  nav a { margin-right: 1rem; }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 0.5rem 0.6rem; border-bottom: 1px solid #eaeaea; }
+  th { background: #f9f9f9; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #eaeaea; color: #555; font-size: 0.9rem; }
+  footer a { color: #555; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy — ShopCalc</h1>
+  <p class="meta"><strong>Effective date:</strong> 2026-05-18 &middot; <strong>Last updated:</strong> 2026-05-18</p>
+  <nav>
+    <a href="./">Support</a>
+    <a href="./privacy.html">Privacy Policy</a>
+    <a href="./terms.html">Terms of Use</a>
+    <a href="./delete-account.html">Account Deletion</a>
+  </nav>
+
+  <p>This policy describes the data flow of <strong>ShopCalc 1.0</strong> (iOS), bundle ID <code>com.shonbaranes.shopcalc</code>.</p>
+
+  <h2>1. Who we are</h2>
+  <p>ShopCalc is published by <strong>Shon Baranes</strong> (operating brand: <strong>SB Studio</strong>) ("we", "us", "our").</p>
+  <p>Contact: <a href="mailto:sbs.app.supp@gmail.com">sbs.app.supp@gmail.com</a></p>
+
+  <h2>2. What this policy covers</h2>
+  <p>This policy describes what data ShopCalc collects, what stays on your device, what is processed by third parties (specifically Google's AdMob banner ad SDK), and what rights you have. It applies to <strong>ShopCalc 1.0</strong> (iOS), bundle ID <code>com.shonbaranes.shopcalc</code>.</p>
+
+  <h2>3. Plain-language summary</h2>
+  <ul>
+    <li><strong>No account.</strong> ShopCalc does not require sign-up. There is no login.</li>
+    <li><strong>No cloud.</strong> We do not operate any server or user database for ShopCalc.</li>
+    <li><strong>On-device only.</strong> Your saved calculations, saved last-prices, and currency/language preference live in your iPhone's app storage. They are not transmitted to us.</li>
+    <li><strong>One ad slot.</strong> A single non-personalized banner ad at the bottom of the screen, served by Google's AdMob SDK. AdMob may process device/ad-related data under Google's own policies. We do not personalize ads.</li>
+    <li><strong>No tracking prompt.</strong> ShopCalc does not show Apple's "Allow Tracking" (ATT) prompt and does not request the IDFA. We do not perform cross-app or cross-site tracking.</li>
+    <li><strong>One external link.</strong> The "Real-world deals" card opens Amazon in your system browser. Once you are on Amazon, Amazon's privacy policy applies.</li>
+  </ul>
+
+  <h2>4. Data ShopCalc stores on your device only</h2>
+  <p>ShopCalc uses your iPhone's local storage (web localStorage inside the Capacitor WebView) to remember your preferences and recent activity. These values never leave your device through any ShopCalc-controlled channel.</p>
+  <table>
+    <thead><tr><th>Key</th><th>What it stores</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td><code>shopcalc_prefs_v1</code></td><td>Display currency code and UI language</td><td>Set when you change currency (16 options) or language (English, Hebrew, Spanish, Portuguese).</td></tr>
+      <tr><td><code>shopcalc_recent_v1</code></td><td>Up to 20 of your most recent calculations</td><td>Created when a calculation completes. You can clear this in-app.</td></tr>
+      <tr><td><code>shopcalc_price_memory_v1</code></td><td>Up to 50 product entries you chose to save in <strong>Price Memory</strong> (product name, last price, currency, optional note, timestamp)</td><td>Created only when you tap save in the Price Memory tool. You can delete entries individually or clear them.</td></tr>
+    </tbody>
+  </table>
+  <p>The <strong>Basket Total</strong> tool keeps your current basket only in transient memory — closing or reloading the app clears it. Nothing about your basket is written to disk by ShopCalc unless you explicitly save items via another tool.</p>
+  <p>You can erase all on-device ShopCalc data at any time by deleting the app from your iPhone.</p>
+
+  <h2>5. Ads — Google AdMob</h2>
+  <p>ShopCalc displays <strong>one non-personalized adaptive banner ad</strong> at the bottom of the main screen, delivered via the Google Mobile Ads SDK (AdMob) integrated through <code>@capacitor-community/admob</code>.</p>
+  <ul>
+    <li>We request <strong>non-personalized ads only</strong> (the SDK's <code>npa: true</code> flag is set on every ad request).</li>
+    <li>ShopCalc does <strong>not</strong> show Apple's App Tracking Transparency (ATT) prompt and does <strong>not</strong> declare <code>NSUserTrackingUsageDescription</code>. We do not access the IDFA.</li>
+    <li>ShopCalc does <strong>not</strong> use interstitial, rewarded, app-open, full-screen, or video ads. The bottom banner is the only ad format in v1.0.</li>
+    <li>The Google Mobile Ads SDK and Apple's SKAdNetwork framework register the install/ad-attribution events that the underlying ad ecosystem relies on, including a SKAdNetwork-mediated device-level signal. Google's policies and Apple's policies govern this layer; we do not directly receive or store the resulting identifier.</li>
+    <li>Even in non-personalized mode, Google may process certain device and ad-interaction data to deliver the ad and to detect fraud or invalid traffic. We do not control or modify this processing. Google's privacy notice describes what they collect: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a> and <a href="https://support.google.com/admob/answer/7665968">support.google.com/admob/answer/7665968</a> (non-personalized ads).</li>
+    <li>The list of registered SKAdNetwork ad-network identifiers is included in our <code>Info.plist</code> per Apple's iOS 14.5+ requirements. We do not add or remove identifiers outside the standard Google-published list.</li>
+  </ul>
+
+  <h3>5.1 EEA, UK, and Switzerland — Consent</h3>
+  <p>For users in the EEA, the UK, and Switzerland, Google requires a Consent Management Platform (CMP) to obtain consent for ad delivery. ShopCalc uses <strong>Google's User Messaging Platform (UMP)</strong> to surface a consent message:</p>
+  <ul>
+    <li>If you are in a region where consent is required, you will see a consent message before any ad is shown.</li>
+    <li>ShopCalc defaults to <strong>non-personalized ads</strong> regardless of the consent choice (we do not request personalized ads).</li>
+    <li>If consent is declined or unavailable, the banner is suppressed for that session in the affected region; ShopCalc continues to function normally.</li>
+  </ul>
+  <p>Outside the EEA/UK/Switzerland, no consent message is displayed; the non-personalized banner is shown directly.</p>
+
+  <h2>6. Amazon affiliate link</h2>
+  <p>The home screen contains a "Real-world deals" card. Tapping it opens <strong><code>https://www.amazon.com/deals?tag=sbstudio-20</code></strong> in your iPhone's system browser. From that moment on, you are interacting with Amazon, not with ShopCalc.</p>
+  <ul>
+    <li>Amazon's own privacy policy and terms govern your visit to Amazon.</li>
+    <li>ShopCalc receives no personally identifying information back from Amazon about your visit or any purchase.</li>
+    <li>The link includes our <strong>Amazon Associates</strong> tag (<code>sbstudio-20</code>). If you make a qualifying purchase on Amazon during that browsing session, we may earn a small commission. This does not change the price you pay.</li>
+    <li>The affiliate disclosure is also shown inside the app (short label on the deals card and a longer note in the About panel).</li>
+  </ul>
+
+  <h2>7. What ShopCalc does not do</h2>
+  <p>ShopCalc 1.0 does <strong>not</strong>:</p>
+  <ul>
+    <li>Create user accounts, request your email, or ask you to sign up.</li>
+    <li>Operate any backend server, database, or cloud-sync service.</li>
+    <li>Use barcode scanning, OCR, or any camera input.</li>
+    <li>Request precise location, coarse location, or background-location data.</li>
+    <li>Send push notifications or use the Notifications permission.</li>
+    <li>Use Apple Health, HealthKit, Contacts, Photos library, Microphone, Speech, Motion, or any sensitive data API.</li>
+    <li>Offer in-app purchases or subscriptions. There is no payment flow.</li>
+    <li>Integrate RevenueCat, Firebase, Sentry, PostHog, Mixpanel, Amplitude, or any other analytics, attribution, or crash-reporting SDK beyond what is bundled with Google's AdMob SDK and Apple's platform.</li>
+  </ul>
+
+  <h2>8. Standard iOS / App Store telemetry</h2>
+  <p>Apple provides every developer with anonymous, aggregated information about their app (install counts, crash diagnostics, App Store impressions). This is provided by Apple to us as the developer; ShopCalc itself does not initiate this flow. Apple's policies govern this data. See Apple's App Store privacy documentation for details.</p>
+
+  <h2>9. Where data is stored</h2>
+  <table>
+    <thead><tr><th>Location</th><th>What is there</th><th>Controlled by</th></tr></thead>
+    <tbody>
+      <tr><td>Your iPhone (app sandbox / localStorage)</td><td>Preferences, recent calculations, Price Memory entries, transient basket state</td><td>You. Erased by deleting the app.</td></tr>
+      <tr><td>Apple (App Store, App Store Connect, SKAdNetwork registry)</td><td>Standard developer-side analytics, ad-attribution postbacks per Apple's iOS framework</td><td>Apple.</td></tr>
+      <tr><td>Google (AdMob ad serving, fraud/IVT prevention)</td><td>Banner-ad request data per Google's policies</td><td>Google.</td></tr>
+      <tr><td>Amazon (when you tap the affiliate card)</td><td>Your visit to Amazon, governed by Amazon's policies</td><td>Amazon.</td></tr>
+      <tr><td>ShopCalc-operated servers</td><td>Nothing. We do not operate any.</td><td>—</td></tr>
+    </tbody>
+  </table>
+
+  <h2>10. Your rights</h2>
+  <p>Because ShopCalc does not collect or store data about you on servers we control, most "access" and "deletion" requests are satisfied by managing the data on your own device:</p>
+  <ul>
+    <li><strong>Erase ShopCalc data on your device</strong> — delete the app from your iPhone, or use the in-app clear actions for recent calculations / Price Memory entries.</li>
+    <li><strong>Manage AdMob personalization</strong> — even though ShopCalc requests non-personalized ads by default, Google offers user-side controls at <a href="https://adssettings.google.com">adssettings.google.com</a>.</li>
+    <li><strong>Reset Apple's advertising identifier or limit ad tracking</strong> — iOS Settings &rarr; Privacy &amp; Security &rarr; Apple Advertising and Tracking.</li>
+    <li><strong>EEA / UK / Swiss users</strong> — under GDPR / UK GDPR / FADP you have rights of access, rectification, erasure, restriction, objection, and complaint to a supervisory authority. Because ShopCalc collects no personal data on servers we control, most of these rights are exercised in practice via the device controls above and (for AdMob processing) via Google. You may contact us using the address in &sect; 1 for any concern.</li>
+  </ul>
+
+  <h2>11. Children</h2>
+  <p>ShopCalc is a general-audience utility. It is not directed at children under 13, is not enrolled in Apple's Kids Category, and is not Made for Kids. We do not knowingly collect data from children. We rely on Google's AdMob non-personalized-ad mode for ad delivery; Google's policies on ads served to potentially under-age users apply at their layer.</p>
+
+  <h2>12. Tax / VAT disclaimer</h2>
+  <p>ShopCalc's tax and VAT estimators are quick-math aids only. They are <strong>not</strong> tax, legal, or financial advice. Refer to the in-app disclaimer for the same notice.</p>
+
+  <h2>13. Changes to this policy</h2>
+  <p>We may update this policy as ShopCalc evolves. Material changes are reflected in the "Last updated" date at the top of this page and, where appropriate, surfaced inside the app.</p>
+
+  <h2>14. Contact</h2>
+  <p>Questions about this policy or your data: <a href="mailto:sbs.app.supp@gmail.com">sbs.app.supp@gmail.com</a></p>
+
+  <footer>
+    Source: <a href="https://github.com/ShonBaranes/shopcalc-support">github.com/ShonBaranes/shopcalc-support</a> &middot; Last updated 2026-05-18
+  </footer>
+</main>
+</body>
+</html>
